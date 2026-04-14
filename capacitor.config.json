@@ -1,0 +1,17 @@
+{
+  "appId": "com.gnd.erp",
+  "appName": "GND ERP",
+  "webDir": "www",
+  "server": {
+    "url": "https://gndcustoms.com",
+    "cleartext": true
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 3000,
+      "autoHide": true,
+      "backgroundColor": "#ffffff",
+      "showSpinner": true
+    }
+  }
+}

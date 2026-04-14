@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>GND ERP</title>
+</head>
+
+<body>
+
+    <script type="module">
+        import { SplashScreen } from '@capacitor/splash-screen';
+
+        // Keep splash visible initially
+        SplashScreen.show();
+
+        // Load your website
+        window.location.href = "https://gndcustoms.com/";
+
+        // Hide splash after delay (simulate load)
+        setTimeout(() => {
+            SplashScreen.hide();
+        }, 3000); // adjust if needed
+    </script>
+
+</body>
+
+</html>
